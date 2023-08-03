@@ -1,11 +1,11 @@
 import React from 'react';
-import Sidebar from './Sidebar';
+import Navbar from './Navbar';
 // import './Page.css'; 
 
 const HomePage = () => {
   return (
     <div className="page">
-      <Sidebar />
+      <Navbar />
       <div className="content">
         <h1>Home</h1>
       </div>
