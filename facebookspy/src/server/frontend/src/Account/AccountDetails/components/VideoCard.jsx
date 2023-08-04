@@ -27,7 +27,7 @@ const VideoCard = ({ personId }) => {
         <ul>
           {video.map(item => (
             <li key={item.id}>
-              {item.url}
+              <a href={item.url}>Video</a>
             </li>
           ))}
         </ul>
