@@ -7,7 +7,7 @@ const GroupCard = ({ personId }) => {
   const [loading, setLoading] = useState(true);
   
   useEffect(() => {
-    axios.get(`http://localhost:8000/groups/${personId}`)
+    axios.get(`http://localhost:8000/group/${personId}`)
       .then(response => {
         setGroups(response.data);
         setLoading(false);
@@ -21,7 +21,7 @@ const GroupCard = ({ personId }) => {
   
   return (
       <div className="group-card">
-      <h2>Events</h2>
+      <h2>Groups</h2>
       
       {loading ? (
         <LoadingDots />
